@@ -1,0 +1,5 @@
+Konnichiwa!
+I'm just an OS sample input file...
+This is 2nd Question.
+This question clarifies every thing about file descriptors
+INPUT FILE => input.txt = text file
